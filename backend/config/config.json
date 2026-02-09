@@ -1,0 +1,30 @@
+{
+  "serial_port": "COM8",
+  "baudrate": 4000000,
+  "work_mode": 8,
+  "target_fps": 30,
+  "sample_rate": 1.0,
+  "websocket_port": 8080,
+  "presets": {
+    "low_bandwidth": {
+      "fps": 10,
+      "sample_rate": 0.2,
+      "description": "适合网络带宽有限的情况"
+    },
+    "balanced": {
+      "fps": 15,
+      "sample_rate": 0.5,
+      "description": "平衡模式，推荐日常使用"
+    },
+    "high_quality": {
+      "fps": 20,
+      "sample_rate": 0.8,
+      "description": "高质量模式"
+    },
+    "full": {
+      "fps": 30,
+      "sample_rate": 1.0,
+      "description": "完整点云，最高质量"
+    }
+  }
+}

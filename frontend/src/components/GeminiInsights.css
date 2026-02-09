@@ -1,0 +1,362 @@
+/**
+ * RadarSense - Gemini Insights 样式
+ * 深色极简风格，与系统一致
+ */
+
+.gemini-insights {
+  background: #252525;
+  border-radius: 8px;
+  padding: 0.8rem;
+  border: 1px solid #333;
+}
+
+/* 标题栏 */
+.insights-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #333;
+}
+
+.insights-header h3 {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #fff;
+  font-weight: 500;
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.settings-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background 0.2s;
+  color: #888;
+}
+
+.settings-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* 开关 */
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 36px;
+  height: 18px;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-switch .slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #444;
+  transition: 0.3s;
+  border-radius: 18px;
+}
+
+.toggle-switch .slider:before {
+  position: absolute;
+  content: "";
+  height: 14px;
+  width: 14px;
+  left: 2px;
+  bottom: 2px;
+  background-color: #888;
+  transition: 0.3s;
+  border-radius: 50%;
+}
+
+.toggle-switch input:checked + .slider {
+  background-color: #4CAF50;
+}
+
+.toggle-switch input:checked + .slider:before {
+  transform: translateX(18px);
+  background-color: #fff;
+}
+
+/* 连接状态 */
+.connection-status {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.connection-status.connected {
+  background: rgba(76, 175, 80, 0.15);
+  color: #4CAF50;
+}
+
+.connection-status.disconnected {
+  background: rgba(255, 255, 255, 0.05);
+  color: #666;
+}
+
+/* 错误信息 */
+.error-message {
+  background: rgba(244, 67, 54, 0.15);
+  color: #f44336;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+/* 当前洞察 */
+.current-insight {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #333;
+}
+
+.insight-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.pattern-icon {
+  font-size: 24px;
+}
+
+.insight-content {
+  flex: 1;
+}
+
+.behavior-pattern {
+  font-size: 13px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.engagement-state {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.confidence-badge {
+  background: rgba(255, 255, 255, 0.1);
+  color: #aaa;
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.insight-reasoning {
+  font-size: 11px;
+  color: #888;
+  line-height: 1.4;
+  padding: 6px 8px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+/* 叙事性总结 - 深度推理的核心输出 */
+.narrative-summary {
+  font-size: 12px;
+  color: #4CAF50;
+  line-height: 1.4;
+  padding: 8px 10px;
+  background: rgba(76, 175, 80, 0.1);
+  border-radius: 4px;
+  margin-bottom: 6px;
+  border-left: 3px solid #4CAF50;
+}
+
+/* 深度推理信息区 */
+.deep-insights {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.insight-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+}
+
+.tag-label {
+  color: #666;
+}
+
+.tag-value {
+  font-weight: 500;
+}
+
+/* 意图推断 */
+.intent-inference {
+  font-size: 11px;
+  color: #2196F3;
+  padding: 4px 8px;
+  background: rgba(33, 150, 243, 0.1);
+  border-radius: 4px;
+}
+
+/* 异常得分 */
+.anomaly-score {
+  font-size: 10px;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.anomaly-score.medium {
+  background: rgba(255, 152, 0, 0.15);
+  color: #FF9800;
+}
+
+.anomaly-score.high {
+  background: rgba(244, 67, 54, 0.15);
+  color: #f44336;
+}
+
+.suggested-action {
+  margin-top: 6px;
+  font-size: 10px;
+  color: #4CAF50;
+  padding: 4px 8px;
+  background: rgba(76, 175, 80, 0.1);
+  border-radius: 4px;
+}
+
+/* 无洞察状态 */
+.no-insight {
+  text-align: center;
+  padding: 15px;
+  color: #666;
+  font-size: 12px;
+}
+
+.analyzing {
+  color: #4CAF50;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* 事件时间线 */
+.event-timeline {
+  margin-bottom: 8px;
+}
+
+.timeline-header {
+  font-size: 10px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.timeline-tokens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.token {
+  font-size: 9px;
+  padding: 2px 5px;
+  border-radius: 3px;
+  background: #333;
+  color: #888;
+}
+
+.token-enter-zone {
+  background: rgba(76, 175, 80, 0.2);
+  color: #4CAF50;
+}
+
+.token-exit-zone {
+  background: rgba(244, 67, 54, 0.2);
+  color: #f44336;
+}
+
+.token-dwell {
+  background: rgba(33, 150, 243, 0.2);
+  color: #2196F3;
+}
+
+.token-pause {
+  background: rgba(255, 152, 0, 0.2);
+  color: #FF9800;
+}
+
+.token-resume {
+  background: rgba(0, 150, 136, 0.2);
+  color: #009688;
+}
+
+.token-move {
+  background: rgba(156, 39, 176, 0.2);
+  color: #9C27B0;
+}
+
+/* 洞察历史 */
+.insight-history {
+  border-top: 1px solid #333;
+  padding-top: 6px;
+}
+
+.history-header {
+  font-size: 10px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  padding: 3px 6px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 3px;
+}
+
+.history-pattern {
+  font-size: 12px;
+}
+
+.history-state {
+  flex: 1;
+  font-weight: 500;
+}
+
+.history-time {
+  color: #555;
+  font-size: 9px;
+}
